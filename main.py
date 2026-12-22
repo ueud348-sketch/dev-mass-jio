@@ -79,7 +79,7 @@ from mass_gates.sitechk import (
     router as sitechk_router
 )
 
-BOT_TOKEN = "8837253236:AAHPRB4L3CtGeeTWV2x4UhrA7dlfuMXUePs"
+BOT_TOKEN = "9226790828:AAGNtRiQkGPOzO0k03xjTbdMR5wQpr6kPBU"
 LOG_BOT_TOKEN = "8410661643:AAHbCNl6wQ9266pocHynr76nPKtV1h_02-k"
 WEBHOOK_URL = f"https://cxchk.site/{BOT_TOKEN}"
 WEBHOST = "0.0.0.0"
